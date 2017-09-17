@@ -20,7 +20,7 @@ o Message Type 3 – contains the details of a sale and an adjustment operation 
 applied to all stored sales of this product type. Operations can be add, subtract, or multiply e.g Add 20p apples would instruct your application to add 20p to each sale of apples you have recorded.
 
 ## Solution:
-The application listens to messages by file handler. A folder location is monitored where the external companies can drop sales notification files. Each file can have a single sales information or multiple sales information. The applications reads the content in the file and determines the type of message and will process the sale and saves it in-memory. As per the requirement after every 10th message a sales summary report is logged on the console and after 50th message, the application logs and stops. No external API's are used and all the features provided by Java (1.8) are used.
+The application consumes sales notification messages using file handler. I have chosen file listener because it does not require any external libraries like REST or SOAP interfaces. Also the legacy applications which cannot make REST or SOAP calls can create files and drop it in file location. Also the consuming application can process the message asynchronously and throttle the message consumption based on the memory.  A folder location is monitored where the external companies can drop sales notification files. Each file can have a single sales information or multiple sales information. The applications reads the content in the file and determines the type of message and will process the sale and saves it in-memory. As per the requirement after every 10th message a sales summary report is logged on the console and after 50th message, the application logs and stops. No external API's are used and all the features provided by Java (1.8) are used.
 
 ### Technologies used:
 1. Java 8
@@ -48,10 +48,15 @@ This has a main method using which the application can be run.
 Sales Report 
 
 |Product		|Quantity		|Value	|
+
 -------------------------------------------
+
 |banana		|21		|2.1	|
+
 |apple		|43		|16.9	|
+
 |cherrie		|20		|2.0	|
+
 -------------------------------------------
 End
 
@@ -62,18 +67,32 @@ End
 Sales Report
 
 |Product		|Quantity		|Value	|
+
 -------------------------------------------
+
 |banana		|63		|6.93	|
+
 |orange		|42		|4.2	|
+
 |apple		|109		|51.5	|
+
 |cherry		|2		|0.2	|
+
 |strawberrie		|10		|0.1	|
+
 |pineapple		|42		|6.72	|
+
 |Watermelon		|1		|0.2	|
+
 |strawberry		|1		|0.05	|
+
 |cherrie		|40		|2.0	|
+
 |grape		|2		|0.3	|
+
 |watermelon		|25		|5.0	|
+
 |grapes		|1		|0.15	|
+
 -------------------------------------------
 End
