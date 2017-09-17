@@ -96,3 +96,5 @@ Sales Report
 
 -------------------------------------------
 End
+
+**There is test data attached to the project in the file testData.txt if required.**
