@@ -41,8 +41,8 @@ This has a main method using which the application can be run.
 5. After every 10th transaction, a log is generated on the system output.
 6. After 50th transaction, the application logs the report and exists.
 
-### Testing output:
-**For every 10 transaction:**
+## Testing output:
+### For every 10 transaction:
 10 sales notification
 Sales Report 
 |Product		|Quantity		|Value	|
@@ -53,7 +53,7 @@ Sales Report
 -------------------------------------------
 End
 
-**After 50 transactions:**
+### After 50 transactions:
 Application reached 50 messages and cannot process further.
 
 Sales Report
