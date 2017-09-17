@@ -43,8 +43,10 @@ This has a main method using which the application can be run.
 
 ## Testing output:
 ### For every 10 transaction:
-10 sales notification
+* 10 sales notification:
+
 Sales Report 
+
 |Product		|Quantity		|Value	|
 -------------------------------------------
 |banana		|21		|2.1	|
@@ -54,9 +56,11 @@ Sales Report
 End
 
 ### After 50 transactions:
-Application reached 50 messages and cannot process further.
+
+* Application reached 50 messages and cannot process further.
 
 Sales Report
+
 |Product		|Quantity		|Value	|
 -------------------------------------------
 |banana		|63		|6.93	|
